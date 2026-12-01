@@ -9,9 +9,9 @@
 ![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-412991?logo=openai)
 ![Turborepo](https://img.shields.io/badge/Turborepo-2-EF4444?logo=turborepo)
 
-**🌐 Live:** https://todays-tech-tt-web.vercel.app 
-
-**🔔 Slack Subscribe** https://todays-tech-tt-production.up.railway.app/api/v1/slack/oauth/start
+> **📢 서비스 종료 안내**
+>
+> Today's Tech는 **2026년 12월 2일부로 서비스를 종료**했습니다. 웹 서비스와 Slack 구독 알림이 더 이상 제공되지 않으며, 이 저장소는 코드 아카이브로 남겨둡니다. 그동안 이용해 주셔서 감사합니다.
 
 ---
 
